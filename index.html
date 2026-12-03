@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d3b2e">
+  <meta name="description" content="Tenant Connect — apartment resident and building management demo.">
+  <title>TENANT CONNECT</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" data-action="home" aria-label="Tenant Connect home">
+        <span class="brand-mark">TC</span><span><strong>TENANT CONNECT</strong><small>RESIDENT SERVICES</small></span>
+      </a>
+      <div class="top-actions"><span class="demo-pill">DEMO MODE</span><button class="icon-btn" data-action="help" aria-label="Help">?</button></div>
+    </header>
+    <main id="main" class="main-content" aria-live="polite"></main>
+    <footer class="footer"><span>© <span id="year"></span> Tenant Connect</span><span>Prototype · Browser-local data</span></footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
